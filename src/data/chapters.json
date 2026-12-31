@@ -1,0 +1,4106 @@
+[
+  {
+    "id": 1,
+    "courseId": 1,
+    "title": "Web Development Basics",
+    "description": "Understand how websites work, the client-server model, and the tools used to build web applications.",
+    "order": 1,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 1,
+        "title": "Web Development Basics: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Full Stack Web Development, chapter 1: Web Development Basics. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 2,
+        "title": "Web Development Basics: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Full Stack Web Development, chapter 1: Web Development Basics. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 3,
+        "title": "Web Development Basics: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Full Stack Web Development, chapter 1: Web Development Basics. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 1,
+      "title": "Web Development Basics Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 101,
+          "question": "Which statement is the best general description of concept 1 in Web Development Basics?",
+          "options": [
+            "It is a foundational part of Web Development Basics.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 102,
+          "question": "Which statement is the best general description of concept 2 in Web Development Basics?",
+          "options": [
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It helps organize and explain Web Development Basics."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 103,
+          "question": "Which statement is the best general description of concept 3 in Web Development Basics?",
+          "options": [
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is used when applying Web Development Basics in practice.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 104,
+          "question": "Which statement is the best general description of concept 4 in Web Development Basics?",
+          "options": [
+            "It is unrelated to the subject and has no practical use.",
+            "It supports solving tasks related to Web Development Basics.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 105,
+          "question": "Which statement is the best general description of concept 5 in Web Development Basics?",
+          "options": [
+            "It is important to understand the basics of Web Development Basics.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 106,
+          "question": "Which statement is the best general description of concept 6 in Web Development Basics?",
+          "options": [
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It can be practiced through small examples of Web Development Basics."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 107,
+          "question": "Which statement is the best general description of concept 7 in Web Development Basics?",
+          "options": [
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It helps make work involving Web Development Basics more structured.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 108,
+          "question": "Which statement is the best general description of concept 8 in Web Development Basics?",
+          "options": [
+            "It is unrelated to the subject and has no practical use.",
+            "It is one of the concepts covered in Web Development Basics.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 109,
+          "question": "Which statement is the best general description of concept 9 in Web Development Basics?",
+          "options": [
+            "It should be applied according to the problem involving Web Development Basics.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 110,
+          "question": "Which statement is the best general description of concept 10 in Web Development Basics?",
+          "options": [
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It connects the concepts learned in Web Development Basics to practical work."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "courseId": 1,
+    "title": "Frontend Development",
+    "description": "Build responsive interfaces with HTML, CSS, JavaScript, and React fundamentals.",
+    "order": 2,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 4,
+        "title": "Frontend Development: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Full Stack Web Development, chapter 2: Frontend Development. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 5,
+        "title": "Frontend Development: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Full Stack Web Development, chapter 2: Frontend Development. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 6,
+        "title": "Frontend Development: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Full Stack Web Development, chapter 2: Frontend Development. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 2,
+      "title": "Frontend Development Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 201,
+          "question": "Which statement is the best general description of concept 1 in Frontend Development?",
+          "options": [
+            "It is a foundational part of Frontend Development.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 202,
+          "question": "Which statement is the best general description of concept 2 in Frontend Development?",
+          "options": [
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It helps organize and explain Frontend Development."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 203,
+          "question": "Which statement is the best general description of concept 3 in Frontend Development?",
+          "options": [
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is used when applying Frontend Development in practice.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 204,
+          "question": "Which statement is the best general description of concept 4 in Frontend Development?",
+          "options": [
+            "It is unrelated to the subject and has no practical use.",
+            "It supports solving tasks related to Frontend Development.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 205,
+          "question": "Which statement is the best general description of concept 5 in Frontend Development?",
+          "options": [
+            "It is important to understand the basics of Frontend Development.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 206,
+          "question": "Which statement is the best general description of concept 6 in Frontend Development?",
+          "options": [
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It can be practiced through small examples of Frontend Development."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 207,
+          "question": "Which statement is the best general description of concept 7 in Frontend Development?",
+          "options": [
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It helps make work involving Frontend Development more structured.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 208,
+          "question": "Which statement is the best general description of concept 8 in Frontend Development?",
+          "options": [
+            "It is unrelated to the subject and has no practical use.",
+            "It is one of the concepts covered in Frontend Development.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 209,
+          "question": "Which statement is the best general description of concept 9 in Frontend Development?",
+          "options": [
+            "It should be applied according to the problem involving Frontend Development.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 210,
+          "question": "Which statement is the best general description of concept 10 in Frontend Development?",
+          "options": [
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It connects the concepts learned in Frontend Development to practical work."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "courseId": 1,
+    "title": "Backend Development",
+    "description": "Create server-side applications, APIs, and connect applications to databases.",
+    "order": 3,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 7,
+        "title": "Backend Development: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Full Stack Web Development, chapter 3: Backend Development. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 8,
+        "title": "Backend Development: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Full Stack Web Development, chapter 3: Backend Development. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 9,
+        "title": "Backend Development: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Full Stack Web Development, chapter 3: Backend Development. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 3,
+      "title": "Backend Development Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 301,
+          "question": "Which statement is the best general description of concept 1 in Backend Development?",
+          "options": [
+            "It is a foundational part of Backend Development.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 302,
+          "question": "Which statement is the best general description of concept 2 in Backend Development?",
+          "options": [
+            "It helps organize and explain Backend Development.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 303,
+          "question": "Which statement is the best general description of concept 3 in Backend Development?",
+          "options": [
+            "It is used when applying Backend Development in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 304,
+          "question": "Which statement is the best general description of concept 4 in Backend Development?",
+          "options": [
+            "It supports solving tasks related to Backend Development.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 305,
+          "question": "Which statement is the best general description of concept 5 in Backend Development?",
+          "options": [
+            "It is important to understand the basics of Backend Development.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 306,
+          "question": "Which statement is the best general description of concept 6 in Backend Development?",
+          "options": [
+            "It can be practiced through small examples of Backend Development.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 307,
+          "question": "Which statement is the best general description of concept 7 in Backend Development?",
+          "options": [
+            "It helps make work involving Backend Development more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 308,
+          "question": "Which statement is the best general description of concept 8 in Backend Development?",
+          "options": [
+            "It is one of the concepts covered in Backend Development.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 309,
+          "question": "Which statement is the best general description of concept 9 in Backend Development?",
+          "options": [
+            "It should be applied according to the problem involving Backend Development.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 310,
+          "question": "Which statement is the best general description of concept 10 in Backend Development?",
+          "options": [
+            "It connects the concepts learned in Backend Development to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "courseId": 2,
+    "title": "React Fundamentals",
+    "description": "Learn components, JSX, props, and rendering.",
+    "order": 1,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 10,
+        "title": "React Fundamentals: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for React JS Masterclass, chapter 1: React Fundamentals. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 11,
+        "title": "React Fundamentals: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for React JS Masterclass, chapter 1: React Fundamentals. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 12,
+        "title": "React Fundamentals: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for React JS Masterclass, chapter 1: React Fundamentals. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 4,
+      "title": "React Fundamentals Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 401,
+          "question": "Which statement is the best general description of concept 1 in React Fundamentals?",
+          "options": [
+            "It is a foundational part of React Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 402,
+          "question": "Which statement is the best general description of concept 2 in React Fundamentals?",
+          "options": [
+            "It helps organize and explain React Fundamentals.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 403,
+          "question": "Which statement is the best general description of concept 3 in React Fundamentals?",
+          "options": [
+            "It is used when applying React Fundamentals in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 404,
+          "question": "Which statement is the best general description of concept 4 in React Fundamentals?",
+          "options": [
+            "It supports solving tasks related to React Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 405,
+          "question": "Which statement is the best general description of concept 5 in React Fundamentals?",
+          "options": [
+            "It is important to understand the basics of React Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 406,
+          "question": "Which statement is the best general description of concept 6 in React Fundamentals?",
+          "options": [
+            "It can be practiced through small examples of React Fundamentals.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 407,
+          "question": "Which statement is the best general description of concept 7 in React Fundamentals?",
+          "options": [
+            "It helps make work involving React Fundamentals more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 408,
+          "question": "Which statement is the best general description of concept 8 in React Fundamentals?",
+          "options": [
+            "It is one of the concepts covered in React Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 409,
+          "question": "Which statement is the best general description of concept 9 in React Fundamentals?",
+          "options": [
+            "It should be applied according to the problem involving React Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 410,
+          "question": "Which statement is the best general description of concept 10 in React Fundamentals?",
+          "options": [
+            "It connects the concepts learned in React Fundamentals to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "courseId": 2,
+    "title": "Hooks and State Management",
+    "description": "Manage component state and side effects using React hooks.",
+    "order": 2,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 13,
+        "title": "Hooks and State Management: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for React JS Masterclass, chapter 2: Hooks and State Management. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 14,
+        "title": "Hooks and State Management: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for React JS Masterclass, chapter 2: Hooks and State Management. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 15,
+        "title": "Hooks and State Management: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for React JS Masterclass, chapter 2: Hooks and State Management. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 5,
+      "title": "Hooks and State Management Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 501,
+          "question": "Which statement is the best general description of concept 1 in Hooks and State Management?",
+          "options": [
+            "It is a foundational part of Hooks and State Management.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 502,
+          "question": "Which statement is the best general description of concept 2 in Hooks and State Management?",
+          "options": [
+            "It helps organize and explain Hooks and State Management.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 503,
+          "question": "Which statement is the best general description of concept 3 in Hooks and State Management?",
+          "options": [
+            "It is used when applying Hooks and State Management in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 504,
+          "question": "Which statement is the best general description of concept 4 in Hooks and State Management?",
+          "options": [
+            "It supports solving tasks related to Hooks and State Management.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 505,
+          "question": "Which statement is the best general description of concept 5 in Hooks and State Management?",
+          "options": [
+            "It is important to understand the basics of Hooks and State Management.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 506,
+          "question": "Which statement is the best general description of concept 6 in Hooks and State Management?",
+          "options": [
+            "It can be practiced through small examples of Hooks and State Management.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 507,
+          "question": "Which statement is the best general description of concept 7 in Hooks and State Management?",
+          "options": [
+            "It helps make work involving Hooks and State Management more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 508,
+          "question": "Which statement is the best general description of concept 8 in Hooks and State Management?",
+          "options": [
+            "It is one of the concepts covered in Hooks and State Management.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 509,
+          "question": "Which statement is the best general description of concept 9 in Hooks and State Management?",
+          "options": [
+            "It should be applied according to the problem involving Hooks and State Management.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 510,
+          "question": "Which statement is the best general description of concept 10 in Hooks and State Management?",
+          "options": [
+            "It connects the concepts learned in Hooks and State Management to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "courseId": 2,
+    "title": "Routing and Project Building",
+    "description": "Build multi-page React applications and organize a complete project.",
+    "order": 3,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 16,
+        "title": "Routing and Project Building: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for React JS Masterclass, chapter 3: Routing and Project Building. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 17,
+        "title": "Routing and Project Building: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for React JS Masterclass, chapter 3: Routing and Project Building. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 18,
+        "title": "Routing and Project Building: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for React JS Masterclass, chapter 3: Routing and Project Building. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 6,
+      "title": "Routing and Project Building Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 601,
+          "question": "Which statement is the best general description of concept 1 in Routing and Project Building?",
+          "options": [
+            "It is a foundational part of Routing and Project Building.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 602,
+          "question": "Which statement is the best general description of concept 2 in Routing and Project Building?",
+          "options": [
+            "It helps organize and explain Routing and Project Building.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 603,
+          "question": "Which statement is the best general description of concept 3 in Routing and Project Building?",
+          "options": [
+            "It is used when applying Routing and Project Building in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 604,
+          "question": "Which statement is the best general description of concept 4 in Routing and Project Building?",
+          "options": [
+            "It supports solving tasks related to Routing and Project Building.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 605,
+          "question": "Which statement is the best general description of concept 5 in Routing and Project Building?",
+          "options": [
+            "It is important to understand the basics of Routing and Project Building.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 606,
+          "question": "Which statement is the best general description of concept 6 in Routing and Project Building?",
+          "options": [
+            "It can be practiced through small examples of Routing and Project Building.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 607,
+          "question": "Which statement is the best general description of concept 7 in Routing and Project Building?",
+          "options": [
+            "It helps make work involving Routing and Project Building more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 608,
+          "question": "Which statement is the best general description of concept 8 in Routing and Project Building?",
+          "options": [
+            "It is one of the concepts covered in Routing and Project Building.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 609,
+          "question": "Which statement is the best general description of concept 9 in Routing and Project Building?",
+          "options": [
+            "It should be applied according to the problem involving Routing and Project Building.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 610,
+          "question": "Which statement is the best general description of concept 10 in Routing and Project Building?",
+          "options": [
+            "It connects the concepts learned in Routing and Project Building to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "courseId": 3,
+    "title": "Python Fundamentals",
+    "description": "Learn Python syntax, variables, data types, and operators.",
+    "order": 1,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 19,
+        "title": "Python Fundamentals: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Python Programming, chapter 1: Python Fundamentals. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 20,
+        "title": "Python Fundamentals: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Python Programming, chapter 1: Python Fundamentals. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 21,
+        "title": "Python Fundamentals: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Python Programming, chapter 1: Python Fundamentals. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 7,
+      "title": "Python Fundamentals Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 701,
+          "question": "Which statement is the best general description of concept 1 in Python Fundamentals?",
+          "options": [
+            "It is a foundational part of Python Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 702,
+          "question": "Which statement is the best general description of concept 2 in Python Fundamentals?",
+          "options": [
+            "It helps organize and explain Python Fundamentals.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 703,
+          "question": "Which statement is the best general description of concept 3 in Python Fundamentals?",
+          "options": [
+            "It is used when applying Python Fundamentals in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 704,
+          "question": "Which statement is the best general description of concept 4 in Python Fundamentals?",
+          "options": [
+            "It supports solving tasks related to Python Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 705,
+          "question": "Which statement is the best general description of concept 5 in Python Fundamentals?",
+          "options": [
+            "It is important to understand the basics of Python Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 706,
+          "question": "Which statement is the best general description of concept 6 in Python Fundamentals?",
+          "options": [
+            "It can be practiced through small examples of Python Fundamentals.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 707,
+          "question": "Which statement is the best general description of concept 7 in Python Fundamentals?",
+          "options": [
+            "It helps make work involving Python Fundamentals more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 708,
+          "question": "Which statement is the best general description of concept 8 in Python Fundamentals?",
+          "options": [
+            "It is one of the concepts covered in Python Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 709,
+          "question": "Which statement is the best general description of concept 9 in Python Fundamentals?",
+          "options": [
+            "It should be applied according to the problem involving Python Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 710,
+          "question": "Which statement is the best general description of concept 10 in Python Fundamentals?",
+          "options": [
+            "It connects the concepts learned in Python Fundamentals to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "courseId": 3,
+    "title": "Control Flow and Functions",
+    "description": "Use conditions, loops, and reusable functions to solve problems.",
+    "order": 2,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 22,
+        "title": "Control Flow and Functions: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Python Programming, chapter 2: Control Flow and Functions. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 23,
+        "title": "Control Flow and Functions: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Python Programming, chapter 2: Control Flow and Functions. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 24,
+        "title": "Control Flow and Functions: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Python Programming, chapter 2: Control Flow and Functions. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 8,
+      "title": "Control Flow and Functions Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 801,
+          "question": "Which statement is the best general description of concept 1 in Control Flow and Functions?",
+          "options": [
+            "It is a foundational part of Control Flow and Functions.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 802,
+          "question": "Which statement is the best general description of concept 2 in Control Flow and Functions?",
+          "options": [
+            "It helps organize and explain Control Flow and Functions.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 803,
+          "question": "Which statement is the best general description of concept 3 in Control Flow and Functions?",
+          "options": [
+            "It is used when applying Control Flow and Functions in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 804,
+          "question": "Which statement is the best general description of concept 4 in Control Flow and Functions?",
+          "options": [
+            "It supports solving tasks related to Control Flow and Functions.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 805,
+          "question": "Which statement is the best general description of concept 5 in Control Flow and Functions?",
+          "options": [
+            "It is important to understand the basics of Control Flow and Functions.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 806,
+          "question": "Which statement is the best general description of concept 6 in Control Flow and Functions?",
+          "options": [
+            "It can be practiced through small examples of Control Flow and Functions.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 807,
+          "question": "Which statement is the best general description of concept 7 in Control Flow and Functions?",
+          "options": [
+            "It helps make work involving Control Flow and Functions more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 808,
+          "question": "Which statement is the best general description of concept 8 in Control Flow and Functions?",
+          "options": [
+            "It is one of the concepts covered in Control Flow and Functions.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 809,
+          "question": "Which statement is the best general description of concept 9 in Control Flow and Functions?",
+          "options": [
+            "It should be applied according to the problem involving Control Flow and Functions.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 810,
+          "question": "Which statement is the best general description of concept 10 in Control Flow and Functions?",
+          "options": [
+            "It connects the concepts learned in Control Flow and Functions to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "courseId": 3,
+    "title": "Data Structures and File Handling",
+    "description": "Work with collections, files, and basic error handling.",
+    "order": 3,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 25,
+        "title": "Data Structures and File Handling: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Python Programming, chapter 3: Data Structures and File Handling. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 26,
+        "title": "Data Structures and File Handling: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Python Programming, chapter 3: Data Structures and File Handling. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 27,
+        "title": "Data Structures and File Handling: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Python Programming, chapter 3: Data Structures and File Handling. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 9,
+      "title": "Data Structures and File Handling Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 901,
+          "question": "Which statement is the best general description of concept 1 in Data Structures and File Handling?",
+          "options": [
+            "It is a foundational part of Data Structures and File Handling.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 902,
+          "question": "Which statement is the best general description of concept 2 in Data Structures and File Handling?",
+          "options": [
+            "It helps organize and explain Data Structures and File Handling.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 903,
+          "question": "Which statement is the best general description of concept 3 in Data Structures and File Handling?",
+          "options": [
+            "It is used when applying Data Structures and File Handling in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 904,
+          "question": "Which statement is the best general description of concept 4 in Data Structures and File Handling?",
+          "options": [
+            "It supports solving tasks related to Data Structures and File Handling.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 905,
+          "question": "Which statement is the best general description of concept 5 in Data Structures and File Handling?",
+          "options": [
+            "It is important to understand the basics of Data Structures and File Handling.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 906,
+          "question": "Which statement is the best general description of concept 6 in Data Structures and File Handling?",
+          "options": [
+            "It can be practiced through small examples of Data Structures and File Handling.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 907,
+          "question": "Which statement is the best general description of concept 7 in Data Structures and File Handling?",
+          "options": [
+            "It helps make work involving Data Structures and File Handling more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 908,
+          "question": "Which statement is the best general description of concept 8 in Data Structures and File Handling?",
+          "options": [
+            "It is one of the concepts covered in Data Structures and File Handling.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 909,
+          "question": "Which statement is the best general description of concept 9 in Data Structures and File Handling?",
+          "options": [
+            "It should be applied according to the problem involving Data Structures and File Handling.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 910,
+          "question": "Which statement is the best general description of concept 10 in Data Structures and File Handling?",
+          "options": [
+            "It connects the concepts learned in Data Structures and File Handling to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "courseId": 4,
+    "title": "Design and UX Principles",
+    "description": "Understand user-centered design, usability, and design principles.",
+    "order": 1,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 28,
+        "title": "Design and UX Principles: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for UI/UX Design Fundamentals, chapter 1: Design and UX Principles. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 29,
+        "title": "Design and UX Principles: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for UI/UX Design Fundamentals, chapter 1: Design and UX Principles. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 30,
+        "title": "Design and UX Principles: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for UI/UX Design Fundamentals, chapter 1: Design and UX Principles. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 10,
+      "title": "Design and UX Principles Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 1001,
+          "question": "Which statement is the best general description of concept 1 in Design and UX Principles?",
+          "options": [
+            "It is a foundational part of Design and UX Principles.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1002,
+          "question": "Which statement is the best general description of concept 2 in Design and UX Principles?",
+          "options": [
+            "It helps organize and explain Design and UX Principles.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1003,
+          "question": "Which statement is the best general description of concept 3 in Design and UX Principles?",
+          "options": [
+            "It is used when applying Design and UX Principles in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1004,
+          "question": "Which statement is the best general description of concept 4 in Design and UX Principles?",
+          "options": [
+            "It supports solving tasks related to Design and UX Principles.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1005,
+          "question": "Which statement is the best general description of concept 5 in Design and UX Principles?",
+          "options": [
+            "It is important to understand the basics of Design and UX Principles.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1006,
+          "question": "Which statement is the best general description of concept 6 in Design and UX Principles?",
+          "options": [
+            "It can be practiced through small examples of Design and UX Principles.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1007,
+          "question": "Which statement is the best general description of concept 7 in Design and UX Principles?",
+          "options": [
+            "It helps make work involving Design and UX Principles more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1008,
+          "question": "Which statement is the best general description of concept 8 in Design and UX Principles?",
+          "options": [
+            "It is one of the concepts covered in Design and UX Principles.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1009,
+          "question": "Which statement is the best general description of concept 9 in Design and UX Principles?",
+          "options": [
+            "It should be applied according to the problem involving Design and UX Principles.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1010,
+          "question": "Which statement is the best general description of concept 10 in Design and UX Principles?",
+          "options": [
+            "It connects the concepts learned in Design and UX Principles to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "courseId": 4,
+    "title": "Wireframing and Prototyping",
+    "description": "Create user flows, wireframes, and interactive prototypes.",
+    "order": 2,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 31,
+        "title": "Wireframing and Prototyping: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for UI/UX Design Fundamentals, chapter 2: Wireframing and Prototyping. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 32,
+        "title": "Wireframing and Prototyping: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for UI/UX Design Fundamentals, chapter 2: Wireframing and Prototyping. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 33,
+        "title": "Wireframing and Prototyping: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for UI/UX Design Fundamentals, chapter 2: Wireframing and Prototyping. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 11,
+      "title": "Wireframing and Prototyping Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 1101,
+          "question": "Which statement is the best general description of concept 1 in Wireframing and Prototyping?",
+          "options": [
+            "It is a foundational part of Wireframing and Prototyping.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1102,
+          "question": "Which statement is the best general description of concept 2 in Wireframing and Prototyping?",
+          "options": [
+            "It helps organize and explain Wireframing and Prototyping.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1103,
+          "question": "Which statement is the best general description of concept 3 in Wireframing and Prototyping?",
+          "options": [
+            "It is used when applying Wireframing and Prototyping in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1104,
+          "question": "Which statement is the best general description of concept 4 in Wireframing and Prototyping?",
+          "options": [
+            "It supports solving tasks related to Wireframing and Prototyping.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1105,
+          "question": "Which statement is the best general description of concept 5 in Wireframing and Prototyping?",
+          "options": [
+            "It is important to understand the basics of Wireframing and Prototyping.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1106,
+          "question": "Which statement is the best general description of concept 6 in Wireframing and Prototyping?",
+          "options": [
+            "It can be practiced through small examples of Wireframing and Prototyping.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1107,
+          "question": "Which statement is the best general description of concept 7 in Wireframing and Prototyping?",
+          "options": [
+            "It helps make work involving Wireframing and Prototyping more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1108,
+          "question": "Which statement is the best general description of concept 8 in Wireframing and Prototyping?",
+          "options": [
+            "It is one of the concepts covered in Wireframing and Prototyping.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1109,
+          "question": "Which statement is the best general description of concept 9 in Wireframing and Prototyping?",
+          "options": [
+            "It should be applied according to the problem involving Wireframing and Prototyping.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1110,
+          "question": "Which statement is the best general description of concept 10 in Wireframing and Prototyping?",
+          "options": [
+            "It connects the concepts learned in Wireframing and Prototyping to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "courseId": 4,
+    "title": "Visual Design with Figma",
+    "description": "Apply typography, color, spacing, and components in Figma.",
+    "order": 3,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 34,
+        "title": "Visual Design with Figma: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for UI/UX Design Fundamentals, chapter 3: Visual Design with Figma. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 35,
+        "title": "Visual Design with Figma: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for UI/UX Design Fundamentals, chapter 3: Visual Design with Figma. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 36,
+        "title": "Visual Design with Figma: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for UI/UX Design Fundamentals, chapter 3: Visual Design with Figma. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 12,
+      "title": "Visual Design with Figma Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 1201,
+          "question": "Which statement is the best general description of concept 1 in Visual Design with Figma?",
+          "options": [
+            "It is a foundational part of Visual Design with Figma.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1202,
+          "question": "Which statement is the best general description of concept 2 in Visual Design with Figma?",
+          "options": [
+            "It helps organize and explain Visual Design with Figma.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1203,
+          "question": "Which statement is the best general description of concept 3 in Visual Design with Figma?",
+          "options": [
+            "It is used when applying Visual Design with Figma in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1204,
+          "question": "Which statement is the best general description of concept 4 in Visual Design with Figma?",
+          "options": [
+            "It supports solving tasks related to Visual Design with Figma.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1205,
+          "question": "Which statement is the best general description of concept 5 in Visual Design with Figma?",
+          "options": [
+            "It is important to understand the basics of Visual Design with Figma.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1206,
+          "question": "Which statement is the best general description of concept 6 in Visual Design with Figma?",
+          "options": [
+            "It can be practiced through small examples of Visual Design with Figma.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1207,
+          "question": "Which statement is the best general description of concept 7 in Visual Design with Figma?",
+          "options": [
+            "It helps make work involving Visual Design with Figma more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1208,
+          "question": "Which statement is the best general description of concept 8 in Visual Design with Figma?",
+          "options": [
+            "It is one of the concepts covered in Visual Design with Figma.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1209,
+          "question": "Which statement is the best general description of concept 9 in Visual Design with Figma?",
+          "options": [
+            "It should be applied according to the problem involving Visual Design with Figma.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1210,
+          "question": "Which statement is the best general description of concept 10 in Visual Design with Figma?",
+          "options": [
+            "It connects the concepts learned in Visual Design with Figma to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "courseId": 5,
+    "title": "Algorithm Analysis",
+    "description": "Understand problem-solving, complexity, and Big-O notation.",
+    "order": 1,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 37,
+        "title": "Algorithm Analysis: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Data Structures and Algorithms, chapter 1: Algorithm Analysis. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 38,
+        "title": "Algorithm Analysis: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Data Structures and Algorithms, chapter 1: Algorithm Analysis. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 39,
+        "title": "Algorithm Analysis: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Data Structures and Algorithms, chapter 1: Algorithm Analysis. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 13,
+      "title": "Algorithm Analysis Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 1301,
+          "question": "Which statement is the best general description of concept 1 in Algorithm Analysis?",
+          "options": [
+            "It is a foundational part of Algorithm Analysis.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1302,
+          "question": "Which statement is the best general description of concept 2 in Algorithm Analysis?",
+          "options": [
+            "It helps organize and explain Algorithm Analysis.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1303,
+          "question": "Which statement is the best general description of concept 3 in Algorithm Analysis?",
+          "options": [
+            "It is used when applying Algorithm Analysis in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1304,
+          "question": "Which statement is the best general description of concept 4 in Algorithm Analysis?",
+          "options": [
+            "It supports solving tasks related to Algorithm Analysis.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1305,
+          "question": "Which statement is the best general description of concept 5 in Algorithm Analysis?",
+          "options": [
+            "It is important to understand the basics of Algorithm Analysis.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1306,
+          "question": "Which statement is the best general description of concept 6 in Algorithm Analysis?",
+          "options": [
+            "It can be practiced through small examples of Algorithm Analysis.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1307,
+          "question": "Which statement is the best general description of concept 7 in Algorithm Analysis?",
+          "options": [
+            "It helps make work involving Algorithm Analysis more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1308,
+          "question": "Which statement is the best general description of concept 8 in Algorithm Analysis?",
+          "options": [
+            "It is one of the concepts covered in Algorithm Analysis.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1309,
+          "question": "Which statement is the best general description of concept 9 in Algorithm Analysis?",
+          "options": [
+            "It should be applied according to the problem involving Algorithm Analysis.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1310,
+          "question": "Which statement is the best general description of concept 10 in Algorithm Analysis?",
+          "options": [
+            "It connects the concepts learned in Algorithm Analysis to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "courseId": 5,
+    "title": "Core Data Structures",
+    "description": "Explore arrays, linked lists, stacks, queues, trees, and hash tables.",
+    "order": 2,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 40,
+        "title": "Core Data Structures: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Data Structures and Algorithms, chapter 2: Core Data Structures. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 41,
+        "title": "Core Data Structures: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Data Structures and Algorithms, chapter 2: Core Data Structures. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 42,
+        "title": "Core Data Structures: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Data Structures and Algorithms, chapter 2: Core Data Structures. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 14,
+      "title": "Core Data Structures Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 1401,
+          "question": "Which statement is the best general description of concept 1 in Core Data Structures?",
+          "options": [
+            "It is a foundational part of Core Data Structures.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1402,
+          "question": "Which statement is the best general description of concept 2 in Core Data Structures?",
+          "options": [
+            "It helps organize and explain Core Data Structures.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1403,
+          "question": "Which statement is the best general description of concept 3 in Core Data Structures?",
+          "options": [
+            "It is used when applying Core Data Structures in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1404,
+          "question": "Which statement is the best general description of concept 4 in Core Data Structures?",
+          "options": [
+            "It supports solving tasks related to Core Data Structures.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1405,
+          "question": "Which statement is the best general description of concept 5 in Core Data Structures?",
+          "options": [
+            "It is important to understand the basics of Core Data Structures.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1406,
+          "question": "Which statement is the best general description of concept 6 in Core Data Structures?",
+          "options": [
+            "It can be practiced through small examples of Core Data Structures.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1407,
+          "question": "Which statement is the best general description of concept 7 in Core Data Structures?",
+          "options": [
+            "It helps make work involving Core Data Structures more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1408,
+          "question": "Which statement is the best general description of concept 8 in Core Data Structures?",
+          "options": [
+            "It is one of the concepts covered in Core Data Structures.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1409,
+          "question": "Which statement is the best general description of concept 9 in Core Data Structures?",
+          "options": [
+            "It should be applied according to the problem involving Core Data Structures.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1410,
+          "question": "Which statement is the best general description of concept 10 in Core Data Structures?",
+          "options": [
+            "It connects the concepts learned in Core Data Structures to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "courseId": 5,
+    "title": "Searching and Sorting",
+    "description": "Apply searching and sorting algorithms to practical problems.",
+    "order": 3,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 43,
+        "title": "Searching and Sorting: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Data Structures and Algorithms, chapter 3: Searching and Sorting. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 44,
+        "title": "Searching and Sorting: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Data Structures and Algorithms, chapter 3: Searching and Sorting. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 45,
+        "title": "Searching and Sorting: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Data Structures and Algorithms, chapter 3: Searching and Sorting. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 15,
+      "title": "Searching and Sorting Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 1501,
+          "question": "Which statement is the best general description of concept 1 in Searching and Sorting?",
+          "options": [
+            "It is a foundational part of Searching and Sorting.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1502,
+          "question": "Which statement is the best general description of concept 2 in Searching and Sorting?",
+          "options": [
+            "It helps organize and explain Searching and Sorting.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1503,
+          "question": "Which statement is the best general description of concept 3 in Searching and Sorting?",
+          "options": [
+            "It is used when applying Searching and Sorting in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1504,
+          "question": "Which statement is the best general description of concept 4 in Searching and Sorting?",
+          "options": [
+            "It supports solving tasks related to Searching and Sorting.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1505,
+          "question": "Which statement is the best general description of concept 5 in Searching and Sorting?",
+          "options": [
+            "It is important to understand the basics of Searching and Sorting.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1506,
+          "question": "Which statement is the best general description of concept 6 in Searching and Sorting?",
+          "options": [
+            "It can be practiced through small examples of Searching and Sorting.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1507,
+          "question": "Which statement is the best general description of concept 7 in Searching and Sorting?",
+          "options": [
+            "It helps make work involving Searching and Sorting more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1508,
+          "question": "Which statement is the best general description of concept 8 in Searching and Sorting?",
+          "options": [
+            "It is one of the concepts covered in Searching and Sorting.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1509,
+          "question": "Which statement is the best general description of concept 9 in Searching and Sorting?",
+          "options": [
+            "It should be applied according to the problem involving Searching and Sorting.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1510,
+          "question": "Which statement is the best general description of concept 10 in Searching and Sorting?",
+          "options": [
+            "It connects the concepts learned in Searching and Sorting to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "courseId": 6,
+    "title": "Digital Marketing Basics",
+    "description": "Understand digital channels, audiences, and marketing goals.",
+    "order": 1,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 46,
+        "title": "Digital Marketing Basics: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Digital Marketing, chapter 1: Digital Marketing Basics. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 47,
+        "title": "Digital Marketing Basics: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Digital Marketing, chapter 1: Digital Marketing Basics. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 48,
+        "title": "Digital Marketing Basics: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Digital Marketing, chapter 1: Digital Marketing Basics. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 16,
+      "title": "Digital Marketing Basics Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 1601,
+          "question": "Which statement is the best general description of concept 1 in Digital Marketing Basics?",
+          "options": [
+            "It is a foundational part of Digital Marketing Basics.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1602,
+          "question": "Which statement is the best general description of concept 2 in Digital Marketing Basics?",
+          "options": [
+            "It helps organize and explain Digital Marketing Basics.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1603,
+          "question": "Which statement is the best general description of concept 3 in Digital Marketing Basics?",
+          "options": [
+            "It is used when applying Digital Marketing Basics in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1604,
+          "question": "Which statement is the best general description of concept 4 in Digital Marketing Basics?",
+          "options": [
+            "It supports solving tasks related to Digital Marketing Basics.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1605,
+          "question": "Which statement is the best general description of concept 5 in Digital Marketing Basics?",
+          "options": [
+            "It is important to understand the basics of Digital Marketing Basics.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1606,
+          "question": "Which statement is the best general description of concept 6 in Digital Marketing Basics?",
+          "options": [
+            "It can be practiced through small examples of Digital Marketing Basics.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1607,
+          "question": "Which statement is the best general description of concept 7 in Digital Marketing Basics?",
+          "options": [
+            "It helps make work involving Digital Marketing Basics more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1608,
+          "question": "Which statement is the best general description of concept 8 in Digital Marketing Basics?",
+          "options": [
+            "It is one of the concepts covered in Digital Marketing Basics.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1609,
+          "question": "Which statement is the best general description of concept 9 in Digital Marketing Basics?",
+          "options": [
+            "It should be applied according to the problem involving Digital Marketing Basics.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1610,
+          "question": "Which statement is the best general description of concept 10 in Digital Marketing Basics?",
+          "options": [
+            "It connects the concepts learned in Digital Marketing Basics to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "courseId": 6,
+    "title": "SEO and Content Strategy",
+    "description": "Improve website visibility and plan useful content.",
+    "order": 2,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 49,
+        "title": "SEO and Content Strategy: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Digital Marketing, chapter 2: SEO and Content Strategy. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 50,
+        "title": "SEO and Content Strategy: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Digital Marketing, chapter 2: SEO and Content Strategy. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 51,
+        "title": "SEO and Content Strategy: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Digital Marketing, chapter 2: SEO and Content Strategy. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 17,
+      "title": "SEO and Content Strategy Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 1701,
+          "question": "Which statement is the best general description of concept 1 in SEO and Content Strategy?",
+          "options": [
+            "It is a foundational part of SEO and Content Strategy.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1702,
+          "question": "Which statement is the best general description of concept 2 in SEO and Content Strategy?",
+          "options": [
+            "It helps organize and explain SEO and Content Strategy.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1703,
+          "question": "Which statement is the best general description of concept 3 in SEO and Content Strategy?",
+          "options": [
+            "It is used when applying SEO and Content Strategy in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1704,
+          "question": "Which statement is the best general description of concept 4 in SEO and Content Strategy?",
+          "options": [
+            "It supports solving tasks related to SEO and Content Strategy.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1705,
+          "question": "Which statement is the best general description of concept 5 in SEO and Content Strategy?",
+          "options": [
+            "It is important to understand the basics of SEO and Content Strategy.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1706,
+          "question": "Which statement is the best general description of concept 6 in SEO and Content Strategy?",
+          "options": [
+            "It can be practiced through small examples of SEO and Content Strategy.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1707,
+          "question": "Which statement is the best general description of concept 7 in SEO and Content Strategy?",
+          "options": [
+            "It helps make work involving SEO and Content Strategy more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1708,
+          "question": "Which statement is the best general description of concept 8 in SEO and Content Strategy?",
+          "options": [
+            "It is one of the concepts covered in SEO and Content Strategy.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1709,
+          "question": "Which statement is the best general description of concept 9 in SEO and Content Strategy?",
+          "options": [
+            "It should be applied according to the problem involving SEO and Content Strategy.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1710,
+          "question": "Which statement is the best general description of concept 10 in SEO and Content Strategy?",
+          "options": [
+            "It connects the concepts learned in SEO and Content Strategy to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "courseId": 6,
+    "title": "Social Media and Analytics",
+    "description": "Create social campaigns and measure their performance.",
+    "order": 3,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 52,
+        "title": "Social Media and Analytics: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Digital Marketing, chapter 3: Social Media and Analytics. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 53,
+        "title": "Social Media and Analytics: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Digital Marketing, chapter 3: Social Media and Analytics. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 54,
+        "title": "Social Media and Analytics: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Digital Marketing, chapter 3: Social Media and Analytics. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 18,
+      "title": "Social Media and Analytics Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 1801,
+          "question": "Which statement is the best general description of concept 1 in Social Media and Analytics?",
+          "options": [
+            "It is a foundational part of Social Media and Analytics.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1802,
+          "question": "Which statement is the best general description of concept 2 in Social Media and Analytics?",
+          "options": [
+            "It helps organize and explain Social Media and Analytics.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1803,
+          "question": "Which statement is the best general description of concept 3 in Social Media and Analytics?",
+          "options": [
+            "It is used when applying Social Media and Analytics in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1804,
+          "question": "Which statement is the best general description of concept 4 in Social Media and Analytics?",
+          "options": [
+            "It supports solving tasks related to Social Media and Analytics.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1805,
+          "question": "Which statement is the best general description of concept 5 in Social Media and Analytics?",
+          "options": [
+            "It is important to understand the basics of Social Media and Analytics.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1806,
+          "question": "Which statement is the best general description of concept 6 in Social Media and Analytics?",
+          "options": [
+            "It can be practiced through small examples of Social Media and Analytics.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1807,
+          "question": "Which statement is the best general description of concept 7 in Social Media and Analytics?",
+          "options": [
+            "It helps make work involving Social Media and Analytics more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1808,
+          "question": "Which statement is the best general description of concept 8 in Social Media and Analytics?",
+          "options": [
+            "It is one of the concepts covered in Social Media and Analytics.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1809,
+          "question": "Which statement is the best general description of concept 9 in Social Media and Analytics?",
+          "options": [
+            "It should be applied according to the problem involving Social Media and Analytics.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1810,
+          "question": "Which statement is the best general description of concept 10 in Social Media and Analytics?",
+          "options": [
+            "It connects the concepts learned in Social Media and Analytics to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "courseId": 7,
+    "title": "Database Fundamentals",
+    "description": "Learn tables, records, keys, and relational database concepts.",
+    "order": 1,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 55,
+        "title": "Database Fundamentals: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Database Management, chapter 1: Database Fundamentals. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 56,
+        "title": "Database Fundamentals: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Database Management, chapter 1: Database Fundamentals. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 57,
+        "title": "Database Fundamentals: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Database Management, chapter 1: Database Fundamentals. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 19,
+      "title": "Database Fundamentals Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 1901,
+          "question": "Which statement is the best general description of concept 1 in Database Fundamentals?",
+          "options": [
+            "It is a foundational part of Database Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1902,
+          "question": "Which statement is the best general description of concept 2 in Database Fundamentals?",
+          "options": [
+            "It helps organize and explain Database Fundamentals.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1903,
+          "question": "Which statement is the best general description of concept 3 in Database Fundamentals?",
+          "options": [
+            "It is used when applying Database Fundamentals in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1904,
+          "question": "Which statement is the best general description of concept 4 in Database Fundamentals?",
+          "options": [
+            "It supports solving tasks related to Database Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1905,
+          "question": "Which statement is the best general description of concept 5 in Database Fundamentals?",
+          "options": [
+            "It is important to understand the basics of Database Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1906,
+          "question": "Which statement is the best general description of concept 6 in Database Fundamentals?",
+          "options": [
+            "It can be practiced through small examples of Database Fundamentals.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1907,
+          "question": "Which statement is the best general description of concept 7 in Database Fundamentals?",
+          "options": [
+            "It helps make work involving Database Fundamentals more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1908,
+          "question": "Which statement is the best general description of concept 8 in Database Fundamentals?",
+          "options": [
+            "It is one of the concepts covered in Database Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1909,
+          "question": "Which statement is the best general description of concept 9 in Database Fundamentals?",
+          "options": [
+            "It should be applied according to the problem involving Database Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 1910,
+          "question": "Which statement is the best general description of concept 10 in Database Fundamentals?",
+          "options": [
+            "It connects the concepts learned in Database Fundamentals to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "courseId": 7,
+    "title": "SQL and Relationships",
+    "description": "Write SQL queries and connect related tables.",
+    "order": 2,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 58,
+        "title": "SQL and Relationships: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Database Management, chapter 2: SQL and Relationships. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 59,
+        "title": "SQL and Relationships: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Database Management, chapter 2: SQL and Relationships. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 60,
+        "title": "SQL and Relationships: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Database Management, chapter 2: SQL and Relationships. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 20,
+      "title": "SQL and Relationships Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 2001,
+          "question": "Which statement is the best general description of concept 1 in SQL and Relationships?",
+          "options": [
+            "It is a foundational part of SQL and Relationships.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2002,
+          "question": "Which statement is the best general description of concept 2 in SQL and Relationships?",
+          "options": [
+            "It helps organize and explain SQL and Relationships.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2003,
+          "question": "Which statement is the best general description of concept 3 in SQL and Relationships?",
+          "options": [
+            "It is used when applying SQL and Relationships in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2004,
+          "question": "Which statement is the best general description of concept 4 in SQL and Relationships?",
+          "options": [
+            "It supports solving tasks related to SQL and Relationships.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2005,
+          "question": "Which statement is the best general description of concept 5 in SQL and Relationships?",
+          "options": [
+            "It is important to understand the basics of SQL and Relationships.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2006,
+          "question": "Which statement is the best general description of concept 6 in SQL and Relationships?",
+          "options": [
+            "It can be practiced through small examples of SQL and Relationships.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2007,
+          "question": "Which statement is the best general description of concept 7 in SQL and Relationships?",
+          "options": [
+            "It helps make work involving SQL and Relationships more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2008,
+          "question": "Which statement is the best general description of concept 8 in SQL and Relationships?",
+          "options": [
+            "It is one of the concepts covered in SQL and Relationships.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2009,
+          "question": "Which statement is the best general description of concept 9 in SQL and Relationships?",
+          "options": [
+            "It should be applied according to the problem involving SQL and Relationships.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2010,
+          "question": "Which statement is the best general description of concept 10 in SQL and Relationships?",
+          "options": [
+            "It connects the concepts learned in SQL and Relationships to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "courseId": 7,
+    "title": "Database Design and Optimization",
+    "description": "Design normalized schemas and understand indexes and optimization.",
+    "order": 3,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 61,
+        "title": "Database Design and Optimization: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Database Management, chapter 3: Database Design and Optimization. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 62,
+        "title": "Database Design and Optimization: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Database Management, chapter 3: Database Design and Optimization. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 63,
+        "title": "Database Design and Optimization: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Database Management, chapter 3: Database Design and Optimization. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 21,
+      "title": "Database Design and Optimization Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 2101,
+          "question": "Which statement is the best general description of concept 1 in Database Design and Optimization?",
+          "options": [
+            "It is a foundational part of Database Design and Optimization.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2102,
+          "question": "Which statement is the best general description of concept 2 in Database Design and Optimization?",
+          "options": [
+            "It helps organize and explain Database Design and Optimization.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2103,
+          "question": "Which statement is the best general description of concept 3 in Database Design and Optimization?",
+          "options": [
+            "It is used when applying Database Design and Optimization in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2104,
+          "question": "Which statement is the best general description of concept 4 in Database Design and Optimization?",
+          "options": [
+            "It supports solving tasks related to Database Design and Optimization.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2105,
+          "question": "Which statement is the best general description of concept 5 in Database Design and Optimization?",
+          "options": [
+            "It is important to understand the basics of Database Design and Optimization.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2106,
+          "question": "Which statement is the best general description of concept 6 in Database Design and Optimization?",
+          "options": [
+            "It can be practiced through small examples of Database Design and Optimization.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2107,
+          "question": "Which statement is the best general description of concept 7 in Database Design and Optimization?",
+          "options": [
+            "It helps make work involving Database Design and Optimization more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2108,
+          "question": "Which statement is the best general description of concept 8 in Database Design and Optimization?",
+          "options": [
+            "It is one of the concepts covered in Database Design and Optimization.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2109,
+          "question": "Which statement is the best general description of concept 9 in Database Design and Optimization?",
+          "options": [
+            "It should be applied according to the problem involving Database Design and Optimization.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2110,
+          "question": "Which statement is the best general description of concept 10 in Database Design and Optimization?",
+          "options": [
+            "It connects the concepts learned in Database Design and Optimization to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "courseId": 8,
+    "title": "Machine Learning Foundations",
+    "description": "Understand supervised and unsupervised learning concepts.",
+    "order": 1,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 64,
+        "title": "Machine Learning Foundations: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Machine Learning with Python, chapter 1: Machine Learning Foundations. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 65,
+        "title": "Machine Learning Foundations: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Machine Learning with Python, chapter 1: Machine Learning Foundations. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 66,
+        "title": "Machine Learning Foundations: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Machine Learning with Python, chapter 1: Machine Learning Foundations. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 22,
+      "title": "Machine Learning Foundations Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 2201,
+          "question": "Which statement is the best general description of concept 1 in Machine Learning Foundations?",
+          "options": [
+            "It is a foundational part of Machine Learning Foundations.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2202,
+          "question": "Which statement is the best general description of concept 2 in Machine Learning Foundations?",
+          "options": [
+            "It helps organize and explain Machine Learning Foundations.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2203,
+          "question": "Which statement is the best general description of concept 3 in Machine Learning Foundations?",
+          "options": [
+            "It is used when applying Machine Learning Foundations in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2204,
+          "question": "Which statement is the best general description of concept 4 in Machine Learning Foundations?",
+          "options": [
+            "It supports solving tasks related to Machine Learning Foundations.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2205,
+          "question": "Which statement is the best general description of concept 5 in Machine Learning Foundations?",
+          "options": [
+            "It is important to understand the basics of Machine Learning Foundations.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2206,
+          "question": "Which statement is the best general description of concept 6 in Machine Learning Foundations?",
+          "options": [
+            "It can be practiced through small examples of Machine Learning Foundations.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2207,
+          "question": "Which statement is the best general description of concept 7 in Machine Learning Foundations?",
+          "options": [
+            "It helps make work involving Machine Learning Foundations more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2208,
+          "question": "Which statement is the best general description of concept 8 in Machine Learning Foundations?",
+          "options": [
+            "It is one of the concepts covered in Machine Learning Foundations.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2209,
+          "question": "Which statement is the best general description of concept 9 in Machine Learning Foundations?",
+          "options": [
+            "It should be applied according to the problem involving Machine Learning Foundations.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2210,
+          "question": "Which statement is the best general description of concept 10 in Machine Learning Foundations?",
+          "options": [
+            "It connects the concepts learned in Machine Learning Foundations to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "courseId": 8,
+    "title": "Data Preparation and Models",
+    "description": "Prepare datasets and train introductory machine learning models.",
+    "order": 2,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 67,
+        "title": "Data Preparation and Models: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Machine Learning with Python, chapter 2: Data Preparation and Models. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 68,
+        "title": "Data Preparation and Models: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Machine Learning with Python, chapter 2: Data Preparation and Models. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 69,
+        "title": "Data Preparation and Models: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Machine Learning with Python, chapter 2: Data Preparation and Models. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 23,
+      "title": "Data Preparation and Models Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 2301,
+          "question": "Which statement is the best general description of concept 1 in Data Preparation and Models?",
+          "options": [
+            "It is a foundational part of Data Preparation and Models.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2302,
+          "question": "Which statement is the best general description of concept 2 in Data Preparation and Models?",
+          "options": [
+            "It helps organize and explain Data Preparation and Models.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2303,
+          "question": "Which statement is the best general description of concept 3 in Data Preparation and Models?",
+          "options": [
+            "It is used when applying Data Preparation and Models in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2304,
+          "question": "Which statement is the best general description of concept 4 in Data Preparation and Models?",
+          "options": [
+            "It supports solving tasks related to Data Preparation and Models.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2305,
+          "question": "Which statement is the best general description of concept 5 in Data Preparation and Models?",
+          "options": [
+            "It is important to understand the basics of Data Preparation and Models.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2306,
+          "question": "Which statement is the best general description of concept 6 in Data Preparation and Models?",
+          "options": [
+            "It can be practiced through small examples of Data Preparation and Models.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2307,
+          "question": "Which statement is the best general description of concept 7 in Data Preparation and Models?",
+          "options": [
+            "It helps make work involving Data Preparation and Models more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2308,
+          "question": "Which statement is the best general description of concept 8 in Data Preparation and Models?",
+          "options": [
+            "It is one of the concepts covered in Data Preparation and Models.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2309,
+          "question": "Which statement is the best general description of concept 9 in Data Preparation and Models?",
+          "options": [
+            "It should be applied according to the problem involving Data Preparation and Models.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2310,
+          "question": "Which statement is the best general description of concept 10 in Data Preparation and Models?",
+          "options": [
+            "It connects the concepts learned in Data Preparation and Models to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "courseId": 8,
+    "title": "Model Evaluation",
+    "description": "Evaluate model performance and improve model quality.",
+    "order": 3,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 70,
+        "title": "Model Evaluation: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Machine Learning with Python, chapter 3: Model Evaluation. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 71,
+        "title": "Model Evaluation: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Machine Learning with Python, chapter 3: Model Evaluation. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 72,
+        "title": "Model Evaluation: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Machine Learning with Python, chapter 3: Model Evaluation. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 24,
+      "title": "Model Evaluation Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 2401,
+          "question": "Which statement is the best general description of concept 1 in Model Evaluation?",
+          "options": [
+            "It is a foundational part of Model Evaluation.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2402,
+          "question": "Which statement is the best general description of concept 2 in Model Evaluation?",
+          "options": [
+            "It helps organize and explain Model Evaluation.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2403,
+          "question": "Which statement is the best general description of concept 3 in Model Evaluation?",
+          "options": [
+            "It is used when applying Model Evaluation in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2404,
+          "question": "Which statement is the best general description of concept 4 in Model Evaluation?",
+          "options": [
+            "It supports solving tasks related to Model Evaluation.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2405,
+          "question": "Which statement is the best general description of concept 5 in Model Evaluation?",
+          "options": [
+            "It is important to understand the basics of Model Evaluation.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2406,
+          "question": "Which statement is the best general description of concept 6 in Model Evaluation?",
+          "options": [
+            "It can be practiced through small examples of Model Evaluation.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2407,
+          "question": "Which statement is the best general description of concept 7 in Model Evaluation?",
+          "options": [
+            "It helps make work involving Model Evaluation more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2408,
+          "question": "Which statement is the best general description of concept 8 in Model Evaluation?",
+          "options": [
+            "It is one of the concepts covered in Model Evaluation.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2409,
+          "question": "Which statement is the best general description of concept 9 in Model Evaluation?",
+          "options": [
+            "It should be applied according to the problem involving Model Evaluation.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2410,
+          "question": "Which statement is the best general description of concept 10 in Model Evaluation?",
+          "options": [
+            "It connects the concepts learned in Model Evaluation to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "courseId": 9,
+    "title": "Node.js Fundamentals",
+    "description": "Understand Node.js, modules, npm, and asynchronous JavaScript.",
+    "order": 1,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 73,
+        "title": "Node.js Fundamentals: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Node.js Backend Development, chapter 1: Node.js Fundamentals. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 74,
+        "title": "Node.js Fundamentals: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Node.js Backend Development, chapter 1: Node.js Fundamentals. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 75,
+        "title": "Node.js Fundamentals: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Node.js Backend Development, chapter 1: Node.js Fundamentals. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 25,
+      "title": "Node.js Fundamentals Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 2501,
+          "question": "Which statement is the best general description of concept 1 in Node.js Fundamentals?",
+          "options": [
+            "It is a foundational part of Node.js Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2502,
+          "question": "Which statement is the best general description of concept 2 in Node.js Fundamentals?",
+          "options": [
+            "It helps organize and explain Node.js Fundamentals.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2503,
+          "question": "Which statement is the best general description of concept 3 in Node.js Fundamentals?",
+          "options": [
+            "It is used when applying Node.js Fundamentals in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2504,
+          "question": "Which statement is the best general description of concept 4 in Node.js Fundamentals?",
+          "options": [
+            "It supports solving tasks related to Node.js Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2505,
+          "question": "Which statement is the best general description of concept 5 in Node.js Fundamentals?",
+          "options": [
+            "It is important to understand the basics of Node.js Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2506,
+          "question": "Which statement is the best general description of concept 6 in Node.js Fundamentals?",
+          "options": [
+            "It can be practiced through small examples of Node.js Fundamentals.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2507,
+          "question": "Which statement is the best general description of concept 7 in Node.js Fundamentals?",
+          "options": [
+            "It helps make work involving Node.js Fundamentals more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2508,
+          "question": "Which statement is the best general description of concept 8 in Node.js Fundamentals?",
+          "options": [
+            "It is one of the concepts covered in Node.js Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2509,
+          "question": "Which statement is the best general description of concept 9 in Node.js Fundamentals?",
+          "options": [
+            "It should be applied according to the problem involving Node.js Fundamentals.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2510,
+          "question": "Which statement is the best general description of concept 10 in Node.js Fundamentals?",
+          "options": [
+            "It connects the concepts learned in Node.js Fundamentals to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "courseId": 9,
+    "title": "Express and REST APIs",
+    "description": "Build REST endpoints using Express and middleware.",
+    "order": 2,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 76,
+        "title": "Express and REST APIs: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Node.js Backend Development, chapter 2: Express and REST APIs. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 77,
+        "title": "Express and REST APIs: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Node.js Backend Development, chapter 2: Express and REST APIs. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 78,
+        "title": "Express and REST APIs: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Node.js Backend Development, chapter 2: Express and REST APIs. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 26,
+      "title": "Express and REST APIs Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 2601,
+          "question": "Which statement is the best general description of concept 1 in Express and REST APIs?",
+          "options": [
+            "It is a foundational part of Express and REST APIs.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2602,
+          "question": "Which statement is the best general description of concept 2 in Express and REST APIs?",
+          "options": [
+            "It helps organize and explain Express and REST APIs.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2603,
+          "question": "Which statement is the best general description of concept 3 in Express and REST APIs?",
+          "options": [
+            "It is used when applying Express and REST APIs in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2604,
+          "question": "Which statement is the best general description of concept 4 in Express and REST APIs?",
+          "options": [
+            "It supports solving tasks related to Express and REST APIs.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2605,
+          "question": "Which statement is the best general description of concept 5 in Express and REST APIs?",
+          "options": [
+            "It is important to understand the basics of Express and REST APIs.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2606,
+          "question": "Which statement is the best general description of concept 6 in Express and REST APIs?",
+          "options": [
+            "It can be practiced through small examples of Express and REST APIs.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2607,
+          "question": "Which statement is the best general description of concept 7 in Express and REST APIs?",
+          "options": [
+            "It helps make work involving Express and REST APIs more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2608,
+          "question": "Which statement is the best general description of concept 8 in Express and REST APIs?",
+          "options": [
+            "It is one of the concepts covered in Express and REST APIs.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2609,
+          "question": "Which statement is the best general description of concept 9 in Express and REST APIs?",
+          "options": [
+            "It should be applied according to the problem involving Express and REST APIs.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2610,
+          "question": "Which statement is the best general description of concept 10 in Express and REST APIs?",
+          "options": [
+            "It connects the concepts learned in Express and REST APIs to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "courseId": 9,
+    "title": "Database and Authentication",
+    "description": "Connect a database and implement basic authentication concepts.",
+    "order": 3,
+    "duration": "3 Hours",
+    "lessons": [
+      {
+        "id": 79,
+        "title": "Database and Authentication: Introduction and Core Concepts",
+        "type": "video",
+        "duration": "18 Minutes",
+        "content": "Learn the key ideas and terminology for this topic. This is sample learning content for Node.js Backend Development, chapter 3: Database and Authentication. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      },
+      {
+        "id": 80,
+        "title": "Database and Authentication: Important Tools and Techniques",
+        "type": "reading",
+        "duration": "25 Minutes",
+        "content": "Review the tools, concepts, and techniques used in this chapter. This is sample learning content for Node.js Backend Development, chapter 3: Database and Authentication. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": null
+      },
+      {
+        "id": 81,
+        "title": "Database and Authentication: Practical Walkthrough",
+        "type": "video",
+        "duration": "30 Minutes",
+        "content": "Follow a practical example and apply what you learned. This is sample learning content for Node.js Backend Development, chapter 3: Database and Authentication. Replace this text or video URL with your actual lesson material.",
+        "videoUrl": "https://www.youtube.com/"
+      }
+    ],
+    "quiz": {
+      "id": 27,
+      "title": "Database and Authentication Quiz",
+      "totalQuestions": 10,
+      "passingScore": 7,
+      "questions": [
+        {
+          "id": 2701,
+          "question": "Which statement is the best general description of concept 1 in Database and Authentication?",
+          "options": [
+            "It is a foundational part of Database and Authentication.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2702,
+          "question": "Which statement is the best general description of concept 2 in Database and Authentication?",
+          "options": [
+            "It helps organize and explain Database and Authentication.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2703,
+          "question": "Which statement is the best general description of concept 3 in Database and Authentication?",
+          "options": [
+            "It is used when applying Database and Authentication in practice.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2704,
+          "question": "Which statement is the best general description of concept 4 in Database and Authentication?",
+          "options": [
+            "It supports solving tasks related to Database and Authentication.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2705,
+          "question": "Which statement is the best general description of concept 5 in Database and Authentication?",
+          "options": [
+            "It is important to understand the basics of Database and Authentication.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2706,
+          "question": "Which statement is the best general description of concept 6 in Database and Authentication?",
+          "options": [
+            "It can be practiced through small examples of Database and Authentication.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2707,
+          "question": "Which statement is the best general description of concept 7 in Database and Authentication?",
+          "options": [
+            "It helps make work involving Database and Authentication more structured.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is unrelated to the subject and has no practical use.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2708,
+          "question": "Which statement is the best general description of concept 8 in Database and Authentication?",
+          "options": [
+            "It is one of the concepts covered in Database and Authentication.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2709,
+          "question": "Which statement is the best general description of concept 9 in Database and Authentication?",
+          "options": [
+            "It should be applied according to the problem involving Database and Authentication.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements.",
+            "It is only used to decorate a project."
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 2710,
+          "question": "Which statement is the best general description of concept 10 in Database and Authentication?",
+          "options": [
+            "It connects the concepts learned in Database and Authentication to practical work.",
+            "It is only used to decorate a project.",
+            "It is unrelated to the subject and has no practical use.",
+            "It means skipping planning and ignoring the requirements."
+          ],
+          "correctAnswer": 0
+        }
+      ]
+    }
+  }
+]
